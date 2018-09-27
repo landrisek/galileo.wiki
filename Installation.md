@@ -25,3 +25,8 @@ Creating repositories section can be little annoying but it is neccessary to mak
 4) Copy files from Galileo/assets to your assets folder and add to galileo configuration section name of folder under key **assets** (see [wiki configuration page](https://github.com/landrisek/Galileo/wiki/Configuration))<br>
 5) Register extension in configuration file (see [wiki configuration page](https://github.com/landrisek/Galileo/wiki/Configuration))<br>
 You can find more in [config folder](https://github.com/landrisek/Galileo/tree/master/config)
+### PHP Vendor dependencies: 
+[Nette framework](https://nette.org/)<br>
+### JS Node dependencies: 
+[jquery](https://jquery.com/)<br>
+You can find more in [config folder](https://github.com/landrisek/Masala/tree/master/config)
