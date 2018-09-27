@@ -7,7 +7,7 @@ First inject ISeznamMapFactory and your service (demo example [here](https://git
 ### Create components
 protected function **createComponentSeznamMap()** {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return $this->seznamMapFactory->create()<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->setSeznam($this->myService);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->setSeznam($this->myService);<br>
 }<br>
 If you want to hide map and display it on click you have to call hide method on injected factory<br>
 &nbsp;&nbsp;&nbsp;&nbsp;->hide()<br>
