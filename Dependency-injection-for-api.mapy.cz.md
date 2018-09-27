@@ -2,7 +2,7 @@
 First inject ISeznamMapFactory and your service (demo example [here](https://github.com/landrisek/Galileo/blob/master/demo/SeznamService.php)) implementing [\Galileo\ISeznam](https://github.com/landrisek/Galileo/blob/master/interfaces/ISeznam.php).<br>
 &nbsp;&nbsp;&nbsp;/** @var \Galileo\ISeznamMapFactory @inject */<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $seznamMapFactory;<br>
-&nbsp;&nbsp;&nbsp;/** @var MyService @inject * /<br>
+&nbsp;&nbsp;&nbsp;/** @var MyService @inject */<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $myService;<br>
 ### Create components
 protected function **createComponentSeznamMap()** {<br>
