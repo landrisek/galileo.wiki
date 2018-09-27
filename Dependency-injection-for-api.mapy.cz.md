@@ -1,14 +1,9 @@
 ### Injection<br>
-First inject IBuilder and IRowBuilder.<br>
-/** @var \Masala\IBuilder * /<br>
-&nbsp;&nbsp;&nbsp;&nbsp;public $grid;<br>
-/** @var \Masala\IRowBuilder * /<br>
-&nbsp;&nbsp;&nbsp;&nbsp;public $row;<br>
-There are kinds of value objects holding your SQL or noSQL queries before fetching. Injection of grid and edit row components is following:<br>
-/** @var \Masala\IMasalaFactory @inject * /<br>
-&nbsp;&nbsp;&nbsp;&nbsp;public $masalaFactory;<br>
-/** @var \Masala\IMasalaFormFactory @inject * /<br>
-&nbsp;&nbsp;&nbsp;&nbsp;public $masalaFormFactory;<br>
+First inject ISeznamMapFactory and your service implementing \Galileo\ISeznam.<br>
+/** @var \Galileo\ISeznamMapFactory @inject */<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public $seznamMapFactory;<br>
+/** @var MyService @inject * /<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public $myService;<br>
 ### Presenter action method<br>
 Define your **builder** (value objects) source tables, selection of columns and where clauses in presenter action method by similar way as in Nette Database:<br>
 public **actionDefault**($value) {<br>
