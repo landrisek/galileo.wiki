@@ -1,8 +1,8 @@
 ### Injection<br>
 First inject ISvgmMapFactory and your service (demo example [here](https://github.com/landrisek/Galileo/blob/master/demo/SvgService.php)) implementing [\Galileo\ISvg](https://github.com/landrisek/Galileo/blob/master/interfaces/ISvg.php).<br>
-&nbsp;&nbsp;&nbsp;/** @var \Galileo\ISvgMapFactory @inject */<br>
+&nbsp;&nbsp;&nbsp;/** @var \Galileo\ISvgMapFactory @inject * /<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $svgMapFactory;<br>
-&nbsp;&nbsp;&nbsp;/** @var MyService @inject */<br>
+&nbsp;&nbsp;&nbsp;/** @var MyService @inject * /<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $myService;<br>
 ### Create components
 protected function **createComponentSvgMap()** {<br>
