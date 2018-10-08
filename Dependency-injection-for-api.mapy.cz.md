@@ -10,7 +10,9 @@ protected function **createComponentSeznamMap()** {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->setSeznam($this->myService);<br>
 }<br>
 If you want to hide map and display it on click you have to call hide method on injected factory<br>
-&nbsp;&nbsp;&nbsp;&nbsp;->hide()<br>
+&nbsp;&nbsp;&nbsp;&nbsp;->hide(true)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;or:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;->hide($myClause)<br>
 and [call render method in template](https://github.com/landrisek/Galileo/blob/master/components/SeznamMap.php#L68):<br>
 {control seznamMap:show}<br>
 ### Template<br>
