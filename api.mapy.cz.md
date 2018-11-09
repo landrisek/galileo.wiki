@@ -23,4 +23,15 @@ protected function **createComponentSeznamMap()** {<br>
 }<br>
 ### Template<br>
 Native template system for Galileo is [latte](https://github.com/nette/latte)<br>
+You can render onclick handler like this:<br> 
+{control seznamMap:show}<br>
+or this (for more maps on same pages:<br>
+{control seznamMap:show, $myId}<br>
+or simply this:<br>
+<a class='galileo-seznammap' href='myurl' data-id='seznamMap-0'>Click on me to show map</a><br>
+or (more maps on same page):<br>
+<a class='galileo-seznammap' href='myurl' data-id='seznamMap-{$myId}'>Click on me to show specific map</a><br>
+Map itself will be rendered as:
 {control seznamMap}<br>
+or this (for more maps on same pages:<br>
+{control seznamMap, $myId}<br>
