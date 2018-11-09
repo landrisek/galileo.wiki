@@ -28,7 +28,7 @@ You can render onclick handler like this:<br>
 or this (for more maps on same pages:<br>
 {control seznamMap:show, $myId}<br>
 or simply this:<br>
-&gt;a&lt; class='galileo-seznammap' href='myurl' data-id='seznamMap-0'>Click on me to show map&gt;/a&lt;<br>
+&lt;a&gt; class='galileo-seznammap' href='myurl' data-id='seznamMap-0'&gt;Click on me to show map&lt;/a&gt;<br>
 or (more maps on same page):<br>
 <a class='galileo-seznammap' href='myurl' data-id='seznamMap-{$myId}'>Click on me to show specific map</a><br>
 Map itself will be rendered as:
