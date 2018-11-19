@@ -1,2 +1,4 @@
 ## SeznamMap:show
 You can define your own style for open and close button of mapy.cz component by [ISeznam interface](https://github.com/landrisek/Galileo/blob/master/interfaces/ISeznam.php) methods [open](https://github.com/landrisek/Galileo/blob/master/interfaces/ISeznam.php#L10) and [close](https://github.com/landrisek/Galileo/blob/master/interfaces/ISeznam.php#L10)
+## SeznamMap
+You can overwrite default api.mapy.cz css style with your own [IFacade service](https://github.com/landrisek/galileo/blob/master/interfaces/ISeznam.php) like in [demo](https://github.com/landrisek/galileo/blob/master/demo/SeznamFacade.php#L44)
