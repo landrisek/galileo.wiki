@@ -64,4 +64,4 @@ In this case it will be used default values and default handler for loading. You
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->setStyle(['height' => '400px',<br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'width' => 'auto;',<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;background: url("/assets/mySpinner.gif") no-repeat center center;']);<br>
-For list of layers see [api](https://api.mapy.cz/doc/SMap.html#DEF_BASE)<br>
+For list of layers see [api](https://api.mapy.cz/doc/SMap.html#DEF_BASE) or [source code](https://github.com/landrisek/galileo/blob/master/components/AddMap.php#L35)<br>
