@@ -37,13 +37,14 @@ or this (for more maps on same pages:<br>
 {control seznamMap, $myId}<br>
 ### [Nette Forms](https://github.com/nette/nette)<br>
 After registring in your [configuration file](https://github.com/landrisek/galileo/wiki/Configuration) you use addSeznamMap method in your attached method in same way like [addText](https://api.nette.org/2.4/Nette.Forms.Container.html#_addText) or any other [form method](https://api.nette.org/2.4/Nette.Forms.Container.html):<br>
+**onAttached:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function attached(Nette\ComponentModel\IComponent $presenter): void {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parent::attached($presenter);<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if ($presenter instanceof IPresenter) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->addSeznamMap('myId', 'myLabel');<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
-**onSuccess:<br>
+**onSuccess:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function success(Form $form): void {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$values = $form->getValues(true);<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$longitude = $values['myId']['latitude'];<br>
