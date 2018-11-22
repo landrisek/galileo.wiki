@@ -44,7 +44,7 @@ After registring in your [configuration file](https://github.com/landrisek/galil
 ...<br>
 In this case it will be used default values and default handler for loading. You can override them by settters:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->addSeznamMap('myId', 'myLabel');<br>
-->setCenter(["latitude" => 50.43999582410241, "longitude" => 13.58970093439586,"zoom" => 7,"maxLatitude" => 50.795681,"minLatitude" => 49.88319,"maxLongitude" => 14.21241,"minLongitude" => 12.945251])<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->setCenter(["latitude" => 50.43999582410241, "longitude" => 13.58970093439586,"zoom" => 7,"maxLatitude" => 50.795681,"minLatitude" => 49.88319,"maxLongitude" => 14.21241,"minLongitude" => 12.945251])<br>
 ->setLink($this->link('myHandler!')<br>
 ->setStyle([height:400px;widht:auto;background: url(\'/assets/galileo/images/spinner.gif\') no-repeat center center]);<br>
 ->setLayer('base');<br>
