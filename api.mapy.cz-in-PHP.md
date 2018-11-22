@@ -35,3 +35,15 @@ Map itself will be rendered as:
 {control seznamMap}<br>
 or this (for more maps on same pages:<br>
 {control seznamMap, $myId}<br>
+### [Nette Forms](https://github.com/nette/nette)<br>
+After registring in your [configuration file](https://github.com/landrisek/galileo/wiki/Configuration) you use addSeznamMap method in your attached method in same way like [addText](https://api.nette.org/2.4/Nette.Forms.Container.html#_addText) or any other [form method](https://api.nette.org/2.4/Nette.Forms.Container.html):<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public function attached(Nette\ComponentModel\IComponent $presenter): void {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parent::attached($presenter);
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if ($presenter instanceof IPresenter) {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->addSeznamMap('myId', 'myLabel');<br>
+...<br>
+In this case it will be used default values and default handler for loading. You can override them by settters:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->addSeznamMap('myId', 'myLabel');<br>
+->setCenter(["latitude" => 50.43999582410241, "longitude" => 13.58970093439586,"zoom" => 7,"maxLatitude" => 50.795681,"minLatitude" => 49.88319,"maxLongitude" => 14.21241,"minLongitude" => 12.945251])<br>
+->setLink($this->link('myHandler!')<br>
+->setStyle([height:400px;widht:auto;background: url(\'/assets/galileo/images/spinner.gif\') no-repeat center center]);<br>
